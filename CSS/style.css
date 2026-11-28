@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+ 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+    line-height: 1.7;
+}
+ 
+/* a felso menu */
+header {
+    background-color: black;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+ 
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+ 
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1684d8;
+}
+ 
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+ 
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+ 
+.navbar a:hover {
+    color: #1684d8;
+}
+ 
+/* hero szekcio es a kep a hatterben */
+.hero {
+    height: 85vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)),
+        url("../BMW képek/images.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+ 
+.hero h1 {
+    font-size: 100px;
+    letter-spacing: 10px;
+}
+ 
+.hero h2 {
+    color: #1684d8;
+    font-size: 30px;
+}
+ 
+.hero p {
+    margin: 20px 0;
+    font-size: 20px;
+}
+ 
+.button {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #1684d8;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+ 
+.button:hover {
+    background-color: #0864a9;
+}
+ 
+
+.section {
+    padding: 90px 10%;
+}
+ 
+.section h2 {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #1684d8;
+}
+ 
+.dark {
+    background-color: #080808;
+}
+ 
+.content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+ 
+.content img {
+    width: 45%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+ 
+.text {
+    flex: 1;
+}
+ 
+.text p {
+    margin-bottom: 20px;
+}
+ 
+.text ul {
+    margin-left: 25px;
+}
+ 
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+ 
+.card {
+    background-color: #1c1c1c;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+ 
+.card:hover {
+    transform: translateY(-10px);
+}
+ 
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+ 
+.card h3 {
+    padding: 20px 20px 10px;
+    color: #1684d8;
+}
+ 
+.card p {
+    padding: 0 20px 25px;
+}
+ 
+.facts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+ 
+.fact {
+    background-color: #1c1c1c;
+    padding: 30px;
+    border-left: 4px solid #1684d8;
+    border-radius: 5px;
+}
+ 
+.fact h3 {
+    color: #1684d8;
+    margin-bottom: 10px;
+}
+ 
+.center-text {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+}
+ 
+footer {
+    background-color: #050505;
+    text-align: center;
+    padding: 30px;
+    color: #888;
+}
+ 
+
+@media (max-width: 768px) {
+ 
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+ 
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+ 
+    .hero h1 {
+        font-size: 60px;
+    }
+ 
+    .content {
+        flex-direction: column;
+    }
+ 
+    .content img {
+        width: 100%;
+    }
+ 
+    .cards {
+        grid-template-columns: 1fr;
+    }
+ 
+    .facts {
+        grid-template-columns: 1fr;
+    }
+ 
+    .section {
+        padding: 60px 7%;
+    }
+}
