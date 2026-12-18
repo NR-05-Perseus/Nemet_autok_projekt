@@ -1,20 +1,20 @@
 <!DOCTYPE html>
 <html lang="hu">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Audi - Vorsprung durch Technik</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="CSS/style_audi.css">
 </head>
+
 <body>
     <header class="sticky-top bg-black">
         <nav class="navbar navbar-expand-lg" data-bs-theme="dark" aria-label="Fő navigáció">
             <div class="container-fluid px-0">
                 <a class="navbar-brand fw-bold py-0" href="#kezdolap">AUDI</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#audiMenu"
-                        aria-controls="audiMenu" aria-expanded="false" aria-label="Menü megnyitása vagy bezárása">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#audiMenu" aria-controls="audiMenu" aria-expanded="false" aria-label="Menü megnyitása vagy bezárása">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="audiMenu">
@@ -31,13 +31,123 @@
         </nav>
     </header>
 
- 
-    
+
+    <main>
+        <section id="kezdolap" class="hero d-flex flex-column justify-content-center align-items-center text-center">
+            <h1 class="display-2 fw-bold">Audi</h1>
+            <p class="fs-4">Vorsprung durch Technik</p>
+            <a class="btn btn-danger" href="#tortenelem">Tovább a cikkre</a>
+        </section>
+
+
+
+
+        <section id="tortenelem" class="container py-5">
+            <h2 class="text-center mb-4">A márka története</h2>
+            <div class="row align-items-center g-4">
+                <div class="col-md-5">
+                    <img class="img-fluid rounded" src="Audi_kepek/audi-tip-c.jpg" alt="Egy régi Audi Typ C">
+                </div>
+                <div class="col-md-7">
+                    <p>August Horch a németországi Zwickauban alapította meg a vállalkozását. Az első Audi 1910-ben készült el.</p>
+                    <p>1932-ben az Audi az Auto Union része lett. A második világháború után a vállalat Ingolstadtban indult újra, és 1985 óta az Audi AG nevet viseli.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="logo" class="bg-black py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">A négy karika jelentése</h2>
+                <div class="row align-items-center g-4">
+                    <div class="col-md-5">
+                        <img class="img-fluid rounded bg-light p-4" src="Audi_kepek/audi-logo.svg" alt="Az Audi négy karikája">
+                    </div>
+                    <div class="col-md-7">
+                        <p>A négy karika négy márkát jelképez: az Audit, a DKW-t, a Horchot és a Wanderert. 1932-ben együtt hozták létre az Auto Uniont.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <!-- Kártyák 3 db -->
+
+
+        <section id="modellek" class="container py-5">
+            <h2 class="text-center mb-4">Híres Audi modellek</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img class="card-img-top" src="Audi_kepek/audi-tt.jpg" alt="Ezüstszínű Audi TT">
+                        <div class="card-body">
+                            <h3 class="card-title">Audi TT</h3>
+                            <p class="card-text">A lekerekített formájú TT 1998-ban jelent meg. Kupé és nyitott tetős változat is készült belőle.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img class="card-img-top" src="Audi_kepek/audi-rs2.jpg" alt="Audi RS 2 Avant">
+                        <div class="card-body">
+                            <h3 class="card-title">Audi RS 2 Avant</h3>
+                            <p class="card-text">Az első RS modell egy sportos kombi volt, amelyet az Audi a Porschéval közösen fejlesztett.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img class="card-img-top" src="Audi_kepek/audi-r8.jpg" alt="Audi R8 V10">
+                        <div class="card-body">
+                            <h3 class="card-title">Audi R8</h3>
+                            <p class="card-text">A középmotoros sportautót 2006-ban mutatták be. Később V10-es motorral is gyártották.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+        <section id="quattro" class="bg-black py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Quattro összkerékhajtás</h2>
+                <div class="row align-items-center g-4">
+                    <div class="col-md-5">
+                        <img class="img-fluid rounded" src="Audi_kepek/audi-quattro.jpg" alt="Audi Sport quattro raliautó">
+                    </div>
+                    <div class="col-md-7">
+                        <p>Az Audi 1980-ban mutatta be a quattro kupét. A quattro olaszul négyet jelent, ami a négy hajtott kerékre utal.</p>
+                        <p>Az összkerékhajtás például havas úton vagy murván javíthatja a tapadást. Az Audi a raliban is sikeres volt vele.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section id="erdekessegek" class="container py-5">
+            <h2 class="text-center mb-4">Érdekességek</h2>
+            <ul>
+                <li>Az Audi név Horch vezetéknevének latin megfelelője. A jelentése „figyelj!”.</li>
+                <li>Győrben 1998-ban indult el az Audi TT Coupé gyártása.</li>
+                <li>A „Vorsprung durch Technik” jelmondat 1971-ből származik.</li>
+                <li>Az utcai R8 egy Le Mans-i versenyautóról kapta a nevét.</li>
+            </ul>
+        </section>
+    </main>
+
+
+
+
 
     <footer class="bg-black text-center py-3">
         Audi - Vorsprung durch Technik
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
+
 </html>
