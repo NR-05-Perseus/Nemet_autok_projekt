@@ -1,0 +1,50 @@
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    padding: 20px 0;
+    line-height: 1.7;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    max-width: calc(100% - 60px);
+}
+
+
+.navbar-brand,
+.navbar-brand:hover,
+h1,
+h2,
+.card-title,
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+    color: #70df9a;
+}
+
+
+.navbar .nav-link {
+    color: white;
+}
+
+.bevezeto {
+    max-width: 720px;
+}
+
+.card {
+    background-color: #1c1c1c;
+    color: white;
+}
+
+.card:hover,
+.card:focus-visible {
+    border-color: #70df9a;
+}
+
+.card-img-top {
+    height: 210px;
+    object-fit: cover;
+}
