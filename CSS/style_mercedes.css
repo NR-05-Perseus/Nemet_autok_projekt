@@ -21,3 +21,14 @@ body {
 .navbar .nav-link:hover {
     color: white;
 }
+
+.hero {
+    min-height: 80vh;
+    background-image: url("../Mercedes_kepek/mercedes-hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1, .hero p {
+    text-shadow: 2px 2px 8px black;
+}
