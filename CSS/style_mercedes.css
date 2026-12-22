@@ -29,6 +29,18 @@ body {
     background-position: center;
 }
 
-.hero h1, .hero p {
+.hero h1,
+.hero p {
     text-shadow: 2px 2px 8px black;
+}
+
+.card {
+    background-color: #161616;
+    color: #e6e6e6;
+    border: 1px solid #282828;
+}
+
+.card:hover {
+    background-color: #1e1e1f;
+    border-color: #444;
 }
