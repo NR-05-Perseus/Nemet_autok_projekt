@@ -50,3 +50,11 @@ body {
     object-fit: cover;
 }
 
+header {
+    border-bottom: 1px solid #222;
+}
+
+footer {
+    color: #888;
+    border-top: 1px solid #222;
+}
