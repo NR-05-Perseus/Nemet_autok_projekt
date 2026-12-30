@@ -4,14 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BMW – Bajor autógyár</title>
-<link rel="stylesheet" href="../Nemet_autok_projekt/CSS/style_bmw.css">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="CSS/style_bmw.css">
+
 </head>
 <body>
+<a class="skip-link" href="#tartalom">Ugrás a tartalomra</a>
 
 <header>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Fő navigáció">
         <div class="logo">BMW</div>
-        <ul>
+        <ul class="nav-links">
             <li><a href="#tortenelem">Történelem</a></li>
             <li><a href="#logo">Logó</a></li>
             <li><a href="#modellek">Modellek</a></li>
@@ -21,6 +25,7 @@
     </nav>
 </header>
 
+<main id="tartalom">
 <section class="hero">
     <div class="hero-content">
         <h1>BMW</h1>
@@ -33,10 +38,10 @@
 <section id="tortenelem" class="section">
     <h2>A BMW története</h2>
 
-    <div class="content">
-        <img src="../Nemet_autok_projekt/BMW képek/images (1).jpg" alt="egy régi BMW autó">
+    <div class="content row align-items-center">
+        <img class="col-12 col-lg-5" src="BMW képek/images (1).jpg" alt="egy régi BMW autó">
 
-        <div class="text">
+        <div class="text col-12 col-lg-7">
             <p>
                 A BMW egy német márka, a Bayerische Motoren Werke, ami
                 nagyjából annyit jelent, hogy bajor motorgyár. 1916-ban
@@ -46,7 +51,7 @@
 
             <p>
                 Az autózásba később kellett átugraniuk, mert a háború
-                után már nem volt akkora igény a motorsokra. Aztán
+                után már nem volt akkora igény a motorokra. Aztán
                 jöttek a motorkerékpárok, az R series, aztán végre az
                 autók.
             </p>
@@ -55,7 +60,7 @@
                 A 70-es években csinálták meg a BMW Motorsportot, ami
                 később az M-es modelleket adta, és innentől kezdve a
                 BMW már nem csak egy autógyár lett, hanem egyfajta
-                sport márka is.
+                sportmárka is.
             </p>
 
             <p>
@@ -69,10 +74,10 @@
 <section id="logo" class="section dark">
     <h2>A logó jelentése</h2>
 
-    <div class="content">
-        <img src="../Nemet_autok_projekt/BMW képek/logo.jpg" alt="BMW logó">
+    <div class="content row align-items-center">
+        <img class="col-12 col-lg-5" src="BMW képek/logo.jpg" alt="BMW logó">
 
-        <div class="text">
+        <div class="text col-12 col-lg-7">
             <p>
                 A kék-fehér köröket mindenki ismeri. A színek
                 Bajorországra utalnak, hiszen onnan származik a cég.
@@ -83,7 +88,7 @@
                 légcsavart ábrázol, ami valószínűleg a repülős
                 múlthoz köthető. Bár a BMW-nél kifejezetten mondták,
                 hogy nem ez volt a szándék, de a legendában sokan
-                thusbelnek.
+                hisznek.
             </p>
         </div>
     </div>
@@ -94,33 +99,33 @@
 
     <div class="cards">
 
-        <div class="card">
-            <img src="../Nemet_autok_projekt/BMW képek/e30.jpg" alt="BMW E30">
+        <article class="card">
+            <img src="BMW képek/e30.jpg" alt="BMW E30">
             <h3>BMW 3-as sorozat</h3>
-            <p>
+            <p >
                 Ez talán a legikonikusabb BMW, legalábbis a régebbi
-                időkben. Sportos, jó vezethető, és a 90-es években
+                időkben. Sportos, jól vezethető, és a 90-es években
                 mindenki ilyet akart.
             </p>
-        </div>
+        </article>
 
-        <div class="card">
-            <img src="../Nemet_autok_projekt/BMW képek/images (2).jpg" alt="BMW 5-ös sorozat">
+        <article class="card">
+            <img src="BMW képek/images (2).jpg" alt="BMW 5-ös sorozat">
             <h3>BMW 5-ös sorozat</h3>
-            <p>
+            <p >
                 Kicsit nagyobb, kicsit kényelmesebb, de ugyanúgy
                 élvezhető vezetni, mint a 3-ast.
             </p>
-        </div>
+        </article>
 
-        <div class="card">
-            <img src="../Nemet_autok_projekt/BMW képek/i8.jpg" alt="BMW i8">
+        <article class="card">
+            <img src="BMW képek/i8.jpg" alt="BMW i8">
             <h3>BMW i8</h3>
-            <p>
-                Ez már a modernBMW, plug-in hibrid, és olyan formája
+            <p >
+                Ez már a modern BMW, plug-in hibrid, és olyan formája
                 van, mintha a jövőből jött volna.
             </p>
-        </div>
+        </article>
 
     </div>
 </section>
@@ -128,10 +133,10 @@
 <section id="m-modellek" class="section dark">
     <h2>BMW M modellek</h2>
 
-    <div class="content">
-        <img src="../Nemet_autok_projekt/BMW képek/m3.jpg" alt="BMW M3">
+    <div class="content row align-items-center">
+        <img class="col-12 col-lg-5" src="BMW képek/m3.jpg" alt="BMW M3">
 
-        <div class="text">
+        <div class="text col-12 col-lg-7">
             <p>
                 A BMW Motorsport 1972-ben indult. Azt próbálták meg
                 kideríteni, hogyan lehet a versenysport tapasztalatát
@@ -145,7 +150,7 @@
                 legyenek.
             </p>
 
-            <ul>
+            <ul class="nav-links">
                 <li>BMW M3</li>
                 <li>BMW M4</li>
                 <li>BMW M5</li>
@@ -177,7 +182,7 @@
         <div class="fact">
             <h3>BMW M1</h3>
             <p>
-                Az elsőBMW M sportautója, ami középmotoros
+                Az első BMW M sportautója, ami középmotoros
                 elrendezésű volt.
             </p>
         </div>
@@ -200,7 +205,7 @@
         A márka most is fókuszál az innovációra, az
         elektromos autókra és a digitalizációra. Van
         hibrid, van elektromos, és van a régi, normál
-        benzin autó is, úgyhogy mindenki megtalálja,
+        benzines autó is, úgyhogy mindenki megtalálja,
         ami neki tetszik.
     </p>
 </section>
@@ -209,6 +214,9 @@
     <p>BMW – Freude am Fahren</p>
     
 </footer>
+</main>
 
 </body>
 </html>
+
+
